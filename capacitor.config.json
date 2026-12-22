@@ -1,0 +1,8 @@
+{
+  "appId": "com.tricolor.binisha142",
+  "appName": "TRI COLOR BINISHA",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
